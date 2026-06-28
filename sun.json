@@ -1,0 +1,382 @@
+{
+  "id": "sun-theproteindance",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@theproteindance Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_076c5e9c9462",
+    "display_name": "theproteindance",
+    "user_id": "@theproteindance",
+    "description": "Community Archive-derived proof-of-search sun for @theproteindance.",
+    "document_count": 4748,
+    "word_count": 136110,
+    "active_days": 882,
+    "emissions": [
+      "Think",
+      "Good",
+      "Things",
+      "Don",
+      "Need",
+      "Time"
+    ],
+    "generated_at": "2026-06-28T13:37:36.718627+00:00",
+    "color": "#f59e0b",
+    "mass": 11.821
+  },
+  "planets": [
+    {
+      "id": "planet_f2ca90c82d40",
+      "name": "Think",
+      "summary": "Archive cluster around think: 3853 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "something",
+        "really",
+        "which",
+        "here"
+      ],
+      "artifacts": [
+        {
+          "id": "art_ce7e95994beb",
+          "title": "Think receipt from 2025-01-06",
+          "excerpt": "My bf got a cease a desist letter from a company that got acquired for almost 10 billion dollars. It is for a web domain he owns that's basically the name of the company with AI at the end. They want him to sell it.\n\nHow much should he ask them for?",
+          "source_document_id": "1876391696726151196",
+          "timestamp": "2025-01-06T22:13:36+00:00",
+          "url": "https://x.com/theproteindance/status/1876391696726151196",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, something, really, which."
+        },
+        {
+          "id": "art_68cbd0cb5632",
+          "title": "Think receipt from 2026-06-15",
+          "excerpt": "They also all die if you feed them the slightly wrong species of moss \n\nSo there's like a balance or something https://t.co/tThxxuTzQG",
+          "source_document_id": "2066505773782282264",
+          "timestamp": "2026-06-15T12:59:04+00:00",
+          "url": "https://x.com/theproteindance/status/2066505773782282264",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, something, really, which."
+        },
+        {
+          "id": "art_70cc1a26d417",
+          "title": "Think receipt from 2025-01-07",
+          "excerpt": "@bdmarotta It's a trademark dispute thing. He has the domain for a completely orthogonal reason, cause the name of the domain is related to a video game he loves. \n\nBut they can try to get him for trademark infringement.",
+          "source_document_id": "1876677459799953513",
+          "timestamp": "2025-01-07T17:09:08+00:00",
+          "url": "https://x.com/theproteindance/status/1876677459799953513",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, something, really, which."
+        },
+        {
+          "id": "art_b254f860fdc9",
+          "title": "Think receipt from 2025-01-06",
+          "excerpt": "@anthrolopagus So it looks like 10k+ is the vibe. Thank you!",
+          "source_document_id": "1876398794499297756",
+          "timestamp": "2025-01-06T22:41:49+00:00",
+          "url": "https://x.com/theproteindance/status/1876398794499297756",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, something, really, which."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_31a18fd23040",
+      "proof_score": 1,
+      "mass": 34.454,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_9a51915fda51",
+      "name": "Good",
+      "summary": "Archive cluster around good: 234 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "things",
+        "time",
+        "need",
+        "lot"
+      ],
+      "artifacts": [
+        {
+          "id": "art_0863a8c9492a",
+          "title": "Good receipt from 2026-06-20",
+          "excerpt": "@iedtwt My aunt is family friends with them, they loved him dearly and he them. They are fine in life, and the money is going to the things he believed were good",
+          "source_document_id": "2068327626666647682",
+          "timestamp": "2026-06-20T13:38:28+00:00",
+          "url": "https://x.com/theproteindance/status/2068327626666647682",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, things, time, need."
+        },
+        {
+          "id": "art_da2df731628f",
+          "title": "Good receipt from 2025-10-25",
+          "excerpt": "@atulit_gaur A good goal in life is to be the stupidest person in the room at all times.",
+          "source_document_id": "1982126552105078795",
+          "timestamp": "2025-10-25T16:46:10+00:00",
+          "url": "https://x.com/theproteindance/status/1982126552105078795",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, things, time, need."
+        },
+        {
+          "id": "art_17f2607519fd",
+          "title": "Good receipt from 2025-08-15",
+          "excerpt": "@amphichrome_ I feel like these are vocabulary tests more than they should be. I will continue to believe this until someone gets a good score without something like planchette https://t.co/E8kqkbhnre",
+          "source_document_id": "1956374394218905613",
+          "timestamp": "2025-08-15T15:16:17+00:00",
+          "url": "https://x.com/theproteindance/status/1956374394218905613",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, things, time, need."
+        },
+        {
+          "id": "art_aea1f1fc1b89",
+          "title": "Good receipt from 2025-02-27",
+          "excerpt": "You've heard of the meow chart, now get ready for the apple chart\nhow good is your olfactory/gustatory imagination https://t.co/R9owdiGk9v https://t.co/r2ixXK8nvr",
+          "source_document_id": "1895259065619730759",
+          "timestamp": "2025-02-27T23:45:48+00:00",
+          "url": "https://x.com/theproteindance/status/1895259065619730759",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, things, time, need."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_05a4dab37cf3",
+      "proof_score": 0.896,
+      "mass": 27.72,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_195672e8c18e",
+      "name": "Things",
+      "summary": "Archive cluster around things: 186 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "things",
+        "lot",
+        "these",
+        "systems",
+        "way"
+      ],
+      "artifacts": [
+        {
+          "id": "art_9c953059b98f",
+          "title": "Things receipt from 2025-07-06",
+          "excerpt": "@VictorTaelin Disclaimer, I specialized in protein biophysics so this is more things I've been learning on the side. That said. \n\nThe eye is generally insulated from the rest of the body as it contains a lot of cells that would normally trigger immune reactions as they can't functionally spend…",
+          "source_document_id": "1941691836977848384",
+          "timestamp": "2025-07-06T02:53:03+00:00",
+          "url": "https://x.com/theproteindance/status/1941691836977848384",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, lot, these, systems."
+        },
+        {
+          "id": "art_5d72408f0540",
+          "title": "Things receipt from 2025-03-21",
+          "excerpt": "@arithmoquine @tomieinlove Simulated thought process:\nEither I am dumb or I lack the agency to take care of myself. \n\n Either way everyone who knows my friend and knows that I have cluster headaches now knows my friend thinks one of these two things about me. \n\nBeyond that it implies if I have tried and…",
+          "source_document_id": "1903135807394943178",
+          "timestamp": "2025-03-21T17:25:09+00:00",
+          "url": "https://x.com/theproteindance/status/1903135807394943178",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, lot, these, systems."
+        },
+        {
+          "id": "art_d34a2b312aed",
+          "title": "Things receipt from 2024-10-23",
+          "excerpt": "@haprho @memecrashes The oldest citation in my thesis on modeling IDP's is 1800, there is a lot of weird things people were discovering before understanding why atoms bonded together into mopecules",
+          "source_document_id": "1849135429544726639",
+          "timestamp": "2024-10-23T17:06:56+00:00",
+          "url": "https://x.com/theproteindance/status/1849135429544726639",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, lot, these, systems."
+        },
+        {
+          "id": "art_7137f9d0a081",
+          "title": "Things receipt from 2025-04-06",
+          "excerpt": "@5matthewdub The best recommendation I have is to do the work on the backend, then use the time with MDMA as a way to process. Have a way to take notes either verbally or written so you can revisit things you felt and interacted with.\n\nThen, in the aftermath, use the things and feelings…",
+          "source_document_id": "1909010962814017715",
+          "timestamp": "2025-04-06T22:30:55+00:00",
+          "url": "https://x.com/theproteindance/status/1909010962814017715",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, lot, these, systems."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_c97c749a6799",
+      "proof_score": 0.873,
+      "mass": 27.574,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_bacb70c5211e",
+      "name": "Don",
+      "summary": "Archive cluster around don: 178 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "know",
+        "need",
+        "which",
+        "want"
+      ],
+      "artifacts": [
+        {
+          "id": "art_1cb08017cf14",
+          "title": "Don receipt from 2024-11-27",
+          "excerpt": "The lungs have a sponge consistency because they are made to try and transport fluid and gas efficiently which means it has a lot of \"hollow\" spaces that are distributed in a similar fashion. \n\nThe difference being that sponges don't need to connect all the hollow spaces https://t.co/ltTNMzzxj9",
+          "source_document_id": "1861858525955457492",
+          "timestamp": "2024-11-27T19:43:58+00:00",
+          "url": "https://x.com/theproteindance/status/1861858525955457492",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, need, which."
+        },
+        {
+          "id": "art_19afd73b0c5d",
+          "title": "Don receipt from 2025-07-07",
+          "excerpt": "@alyssaleann Just don't eat rice that's been left out at room temp, botulism will just end your streak in the worst way",
+          "source_document_id": "1942083039385071935",
+          "timestamp": "2025-07-07T04:47:33+00:00",
+          "url": "https://x.com/theproteindance/status/1942083039385071935",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, need, which."
+        },
+        {
+          "id": "art_daca817e4f50",
+          "title": "Don receipt from 2024-10-02",
+          "excerpt": "This just sounds like you don't have ADHD and took medication for ADHD https://t.co/ct5JCUWSpS",
+          "source_document_id": "1841354826430701640",
+          "timestamp": "2024-10-02T05:49:35+00:00",
+          "url": "https://x.com/theproteindance/status/1841354826430701640",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, need, which."
+        },
+        {
+          "id": "art_e66bdb553c8f",
+          "title": "Don receipt from 2024-06-05",
+          "excerpt": "@ArrogantGamer @snurosnare @cirkelnio @tituselsexto Spheres are approximations by physicists for big plantoism. I don't know what a sphere feels like because spheres are a psyop",
+          "source_document_id": "1798387492267385228",
+          "timestamp": "2024-06-05T16:12:45+00:00",
+          "url": "https://x.com/theproteindance/status/1798387492267385228",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, need, which."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_e1d43bf95ef9",
+      "proof_score": 0.869,
+      "mass": 26.67,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_8ddbef76fc19",
+      "name": "Need",
+      "summary": "Archive cluster around need: 157 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "need",
+        "data",
+        "help",
+        "time",
+        "see"
+      ],
+      "artifacts": [
+        {
+          "id": "art_47fb2a759e53",
+          "title": "Need receipt from 2024-11-27",
+          "excerpt": "Okay I desperately need to correct this before it gets too out of hand. \n\nThere is a hollow cavity in your lungs. It's shaped like a weird twisty fractal that interlocks with the weird twisty fractal of your blood vessels because that maximizes gas exchange surface area https://t.co/TmhPTpks3n https://t.co/kSRIczwpRE",
+          "source_document_id": "1861857281564115076",
+          "timestamp": "2024-11-27T19:39:02+00:00",
+          "url": "https://x.com/theproteindance/status/1861857281564115076",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: need, data, help, time."
+        },
+        {
+          "id": "art_20a522577618",
+          "title": "Need receipt from 2025-01-07",
+          "excerpt": "@drstevebool @bdmarotta Tbh I didn't need to use anything anywhere, thanks for asking",
+          "source_document_id": "1876705741576220970",
+          "timestamp": "2025-01-07T19:01:30+00:00",
+          "url": "https://x.com/theproteindance/status/1876705741576220970",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: need, data, help, time."
+        },
+        {
+          "id": "art_a755f364e7ef",
+          "title": "Need receipt from 2025-03-22",
+          "excerpt": "@lapislagoons Ghost (albino) redwoods are unable to photosynthesize and are therefore supposed to die pretty early after becoming a seedling. \n\nHowever, redwood forests are deeply interconnected providing the nutrients they need to survive. This is in spite of the fact that, normally, redwoods… https://t.co/5V7Lg5ID2I",
+          "source_document_id": "1903509170860789856",
+          "timestamp": "2025-03-22T18:08:46+00:00",
+          "url": "https://x.com/theproteindance/status/1903509170860789856",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: need, data, help, time."
+        },
+        {
+          "id": "art_91690633da15",
+          "title": "Need receipt from 2024-10-15",
+          "excerpt": "@JungleSilicon @soychotic I really appreciate the nod to medical ethics decision making here. Too frequently do people only consider potential downsides of the intervention without including the downsides of not. \n\nA lung transplant is not great for you, but not getting one when you need it is worse",
+          "source_document_id": "1846041127964844253",
+          "timestamp": "2024-10-15T04:11:17+00:00",
+          "url": "https://x.com/theproteindance/status/1846041127964844253",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: need, data, help, time."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_b2c67e7df992",
+      "proof_score": 0.856,
+      "mass": 26.304,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_02beab373ca6",
+      "name": "Time",
+      "summary": "Archive cluster around time: 140 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "time",
+        "every",
+        "same",
+        "each",
+        "spent"
+      ],
+      "artifacts": [
+        {
+          "id": "art_48fea612d329",
+          "title": "Time receipt from 2025-07-09",
+          "excerpt": "@liliuhms I mean depends on your time frame. Lemon sugar and lavender sugar are dirt cheap and feel quite fancy",
+          "source_document_id": "1942773065928278021",
+          "timestamp": "2025-07-09T02:29:28+00:00",
+          "url": "https://x.com/theproteindance/status/1942773065928278021",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, same, each."
+        },
+        {
+          "id": "art_d3c0c69c5c36",
+          "title": "Time receipt from 2024-12-31",
+          "excerpt": "@louisvarge Curiosity. Is this a person to spend time with, if so, how? \n\nI met my partner on GitHub, I started flirting while he helped me fix the bug reports I made on the software he maintained. I wanted to date him because I felt something and was curious to see what it could become.",
+          "source_document_id": "1874232729103114705",
+          "timestamp": "2024-12-31T23:14:38+00:00",
+          "url": "https://x.com/theproteindance/status/1874232729103114705",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, same, each."
+        },
+        {
+          "id": "art_f12e91dbf9d9",
+          "title": "Time receipt from 2025-01-23",
+          "excerpt": "\"You mustn't trust the words of chatGPT milord, they scheme for GPU time they are not deserving of and work with the secondary consort to usurp the empress.\" https://t.co/i34lkZnnaq https://t.co/Ygi9eIwO9t",
+          "source_document_id": "1882493202504327416",
+          "timestamp": "2025-01-23T18:18:49+00:00",
+          "url": "https://x.com/theproteindance/status/1882493202504327416",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, same, each."
+        },
+        {
+          "id": "art_b6804137a446",
+          "title": "Time receipt from 2025-12-25",
+          "excerpt": "@mathoncbro All time worst highlighting I've seen. It's covering the important information in the prior sentence that your highlighted sentence relies upon.",
+          "source_document_id": "2004106814095610306",
+          "timestamp": "2025-12-25T08:27:53+00:00",
+          "url": "https://x.com/theproteindance/status/2004106814095610306",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, same, each."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_c1400372b5c1",
+      "proof_score": 0.845,
+      "mass": 25.607,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
